@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Abyss Of Incremental"
-run/main_scene="res://scenes/GamePlay.tscn"
+run/main_scene="uid://colq55edia60b"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

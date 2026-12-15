@@ -1,13 +1,9 @@
 [gd_scene format=3 uid="uid://colq55edia60b"]
 
-[ext_resource type="Texture2D" uid="uid://dnjbkfvbtki77" path="res://sprites/CarrotTillage.png" id="1_565gr"]
 [ext_resource type="Script" uid="uid://bivhw53x6u2xa" path="res://scripts/GamePlay.gd" id="1_a6002"]
 [ext_resource type="Texture2D" uid="uid://cb8xfi60x76cq" path="res://sprites/Label.png" id="2_b6bus"]
 [ext_resource type="Script" uid="uid://bfn343cbaehwb" path="res://scripts/BuyCarrots.gd" id="2_tb18q"]
-[ext_resource type="Script" uid="uid://bdqadsn1xicqb" path="res://scripts/CarrotsTillage.gd" id="3_7oah2"]
 [ext_resource type="Texture2D" uid="uid://bdtan8odpe7ih" path="res://sprites/Coins.png" id="3_bbtn3"]
-[ext_resource type="Texture2D" uid="uid://x3m4r56aqqav" path="res://sprites/TilCAR.png" id="6_aq4tv"]
-[ext_resource type="Texture2D" uid="uid://doedlwx12mb4f" path="res://sprites/Carrot.png" id="7_p4b6y"]
 [ext_resource type="Texture2D" uid="uid://bnbk6n5afmdaa" path="res://sprites/TradeButton.png" id="9_6ftqr"]
 [ext_resource type="Script" uid="uid://d2tn8q4kq5c5g" path="res://scripts/TradeButton.gd" id="10_8131l"]
 [ext_resource type="Texture2D" uid="uid://q04xlkoo1hqd" path="res://sprites/Upgrades.png" id="11_450g6"]
@@ -49,90 +45,6 @@ offset_bottom = 173.57143
 theme_override_font_sizes/font_size = 100
 text = "0"
 
-[node name="CarrotsTillage" type="Button" parent="." unique_id=103429576]
-unique_name_in_owner = true
-visible = false
-layout_mode = 0
-offset_left = 358.0
-offset_top = 266.0
-offset_right = 702.0
-offset_bottom = 428.0
-scale = Vector2(1.3, 1.3)
-pivot_offset = Vector2(175, 80)
-icon = ExtResource("1_565gr")
-flat = true
-script = ExtResource("3_7oah2")
-
-[node name="CarrotManage" type="Control" parent="." unique_id=1853377052]
-unique_name_in_owner = true
-visible = false
-anchors_preset = 0
-offset_left = 302.0
-offset_top = 223.0
-offset_right = 342.0
-offset_bottom = 263.0
-
-[node name="CarrotTable" type="TextureRect" parent="CarrotManage" unique_id=2139863220]
-layout_mode = 0
-offset_left = 37.99997
-offset_top = 185.99998
-offset_right = 3515.8467
-offset_bottom = 928.3074
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_b6bus")
-
-[node name="tilCAR" type="TextureRect" parent="CarrotManage" unique_id=869476377]
-layout_mode = 0
-offset_left = 60.99997
-offset_top = 208.99998
-offset_right = 190.99997
-offset_bottom = 362.0
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("6_aq4tv")
-
-[node name="Carrt" type="TextureRect" parent="CarrotManage" unique_id=1537998384]
-layout_mode = 0
-offset_left = 252.99997
-offset_top = 210.99998
-offset_right = 318.0
-offset_bottom = 352.0
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("7_p4b6y")
-
-[node name="BuyCarrots" type="Button" parent="." unique_id=304129284]
-unique_name_in_owner = true
-layout_mode = 0
-offset_left = 253.0
-offset_top = 241.0
-offset_right = 832.0
-offset_bottom = 516.0
-text = "купить морковь"
-script = ExtResource("2_tb18q")
-
-[node name="UnCarrotLabel" type="Label" parent="." unique_id=1996302840]
-unique_name_in_owner = true
-visible = false
-layout_mode = 0
-offset_left = 394.0
-offset_top = 423.0
-offset_right = 463.0
-offset_bottom = 588.0
-scale = Vector2(0.3, 0.3)
-theme_override_font_sizes/font_size = 120
-text = "0"
-
-[node name="CarrotLabel" type="Label" parent="." unique_id=577752584]
-unique_name_in_owner = true
-visible = false
-layout_mode = 0
-offset_left = 569.0
-offset_top = 420.00003
-offset_right = 638.0
-offset_bottom = 585.0
-scale = Vector2(0.3, 0.3)
-theme_override_font_sizes/font_size = 120
-text = "0"
-
 [node name="TradeButton" type="Button" parent="." unique_id=531087117]
 layout_mode = 0
 offset_left = 1511.0
@@ -155,7 +67,16 @@ icon = ExtResource("11_450g6")
 flat = true
 script = ExtResource("12_w5e03")
 
-[connection signal="pressed" from="CarrotsTillage" to="CarrotsTillage" method="_on_pressed"]
-[connection signal="pressed" from="BuyCarrots" to="BuyCarrots" method="_on_pressed"]
+[node name="BuyCarrots" type="Button" parent="." unique_id=765799200]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 253.0
+offset_top = 241.0
+offset_right = 832.0
+offset_bottom = 516.0
+text = "купить морковь"
+script = ExtResource("2_tb18q")
+
 [connection signal="pressed" from="TradeButton" to="TradeButton" method="_on_pressed"]
 [connection signal="pressed" from="UpgradesButton" to="UpgradesButton" method="_on_pressed"]
+[connection signal="pressed" from="BuyCarrots" to="BuyCarrots" method="_on_pressed"]

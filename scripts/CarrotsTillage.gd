@@ -10,3 +10,4 @@ func _on_pressed() -> void:
 	tween.tween_property(%CarrotsTillage, "scale", Vector2(1.25, 1.25), 0.05)
 	tween.tween_property(%CarrotsTillage, "scale", Vector2(1.3, 1.3), 0.05)
 	await tween.finished
+	
