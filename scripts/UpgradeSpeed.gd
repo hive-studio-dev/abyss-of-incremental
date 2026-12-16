@@ -1,7 +1,7 @@
 extends Button
 
 func _on_pressed() -> void:
-	if Managment.carrot_timer.wait_time >= 0.5:
+	if Managment.carrot_timer.wait_time <= 0.4:
 		print("Максимальный апгрейд!")
 	elif GameManager.coins.is_greater_than_or_equal_to(PriceManager.calculate_carrot_speed_price()):
 		GameManager.coins = GameManager.coins.minus(PriceManager.calculate_carrot_speed_price()) 
