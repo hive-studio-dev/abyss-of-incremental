@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 GameManager="*uid://cwmcynr2u1eut"
 Managment="*uid://b0xd4pqk6yt3b"
+PriceManager="*uid://cqf8j30gc2jj8"
 
 [display]
 
