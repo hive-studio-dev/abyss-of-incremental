@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dnjbkfvbtki77"
-path="res://.godot/imported/CarrotTillage.png-cabd14ad47efdb1385f5eaa541b13352.ctex"
+uid="uid://b74idp8k61tkf"
+path="res://.godot/imported/TradePressed.png-ac33a98486209faabd4db244d8500e06.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/CarrotTillage.png"
-dest_files=["res://.godot/imported/CarrotTillage.png-cabd14ad47efdb1385f5eaa541b13352.ctex"]
+source_file="res://sprites/TradePressed.png"
+dest_files=["res://.godot/imported/TradePressed.png-ac33a98486209faabd4db244d8500e06.ctex"]
 
 [params]
 

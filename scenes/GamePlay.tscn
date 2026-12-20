@@ -4,7 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://cb8xfi60x76cq" path="res://sprites/Label.png" id="2_b6bus"]
 [ext_resource type="Script" uid="uid://bfn343cbaehwb" path="res://scripts/BuyCarrots.gd" id="2_tb18q"]
 [ext_resource type="Texture2D" uid="uid://bdtan8odpe7ih" path="res://sprites/Coins.png" id="3_bbtn3"]
-[ext_resource type="Texture2D" uid="uid://bnbk6n5afmdaa" path="res://sprites/TradeButton.png" id="9_6ftqr"]
+[ext_resource type="Texture2D" uid="uid://b74idp8k61tkf" path="res://sprites/TradePressed.png" id="5_p4b6y"]
+[ext_resource type="Texture2D" uid="uid://poharppeqasx" path="res://sprites/UpgradesPressd.png" id="8_6ftqr"]
+[ext_resource type="Texture2D" uid="uid://cam8nkjyg1ra4" path="res://sprites/TradeButton.png" id="9_6ftqr"]
 [ext_resource type="Script" uid="uid://d2tn8q4kq5c5g" path="res://scripts/TradeButton.gd" id="10_8131l"]
 [ext_resource type="Texture2D" uid="uid://q04xlkoo1hqd" path="res://sprites/Upgrades.png" id="11_450g6"]
 [ext_resource type="Script" uid="uid://cwolrm75vaprv" path="res://scripts/UpgradesButton.gd" id="12_w5e03"]
@@ -45,26 +47,31 @@ offset_bottom = 173.57143
 theme_override_font_sizes/font_size = 100
 text = "0"
 
-[node name="TradeButton" type="Button" parent="." unique_id=531087117]
+[node name="TradeButton" type="TextureButton" parent="." unique_id=1678877462]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = 1511.0
-offset_top = 25.0
-offset_right = 1669.0
-offset_bottom = 183.0
+offset_left = 1488.0
+offset_top = 1.9999981
+offset_right = 1646.0
+offset_bottom = 160.0
 scale = Vector2(0.7, 0.7)
-icon = ExtResource("9_6ftqr")
-flat = true
+pivot_offset = Vector2(78, 78)
+texture_normal = ExtResource("9_6ftqr")
+texture_pressed = ExtResource("5_p4b6y")
+texture_hover = ExtResource("5_p4b6y")
 script = ExtResource("10_8131l")
 
-[node name="UpgradesButton" type="Button" parent="." unique_id=524703942]
+[node name="UpgradesButton" type="TextureButton" parent="." unique_id=689316415]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 1660.0001
 offset_top = 28.000002
 offset_right = 2020.0001
 offset_bottom = 186.0
 scale = Vector2(0.65, 0.65)
-icon = ExtResource("11_450g6")
-flat = true
+texture_normal = ExtResource("11_450g6")
+texture_pressed = ExtResource("8_6ftqr")
+texture_hover = ExtResource("8_6ftqr")
 script = ExtResource("12_w5e03")
 
 [node name="BuyCarrots" type="Button" parent="." unique_id=765799200]
