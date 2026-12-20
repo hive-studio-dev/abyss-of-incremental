@@ -4,6 +4,8 @@ func _process(delta: float) -> void:
 	
 	%UnCarrotLabel.text = GameManager.carrots_unassembled.to_metric_symbol()
 	%CarrotLabel.text = GameManager.carrots.to_metric_symbol()
+	%CarLabelValue.text = GameManager.carrots_value.to_metric_symbol()
+	%CarLabelSpeed.text = Managment.carrot_timer_wait_time.to_metric_symbol() + str(" ", "/s")
 
 func _ready() -> void:
 	carrot_animated()

@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://colq55edia60b"]
 
 [ext_resource type="Script" uid="uid://bivhw53x6u2xa" path="res://scripts/GamePlay.gd" id="1_a6002"]
+[ext_resource type="Texture2D" uid="uid://d1b3uxtppl33d" path="res://sprites/Group 23.png" id="2_450g6"]
 [ext_resource type="Texture2D" uid="uid://cb8xfi60x76cq" path="res://sprites/Label.png" id="2_b6bus"]
 [ext_resource type="Script" uid="uid://bfn343cbaehwb" path="res://scripts/BuyCarrots.gd" id="2_tb18q"]
 [ext_resource type="Texture2D" uid="uid://bdtan8odpe7ih" path="res://sprites/Coins.png" id="3_bbtn3"]
+[ext_resource type="FontFile" uid="uid://rlm27chjf8fn" path="res://theme/inter-extra-bold (1).otf" id="4_8131l"]
 [ext_resource type="Texture2D" uid="uid://b74idp8k61tkf" path="res://sprites/TradePressed.png" id="5_p4b6y"]
 [ext_resource type="Texture2D" uid="uid://poharppeqasx" path="res://sprites/UpgradesPressd.png" id="8_6ftqr"]
 [ext_resource type="Texture2D" uid="uid://cam8nkjyg1ra4" path="res://sprites/TradeButton.png" id="9_6ftqr"]
@@ -19,6 +21,14 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_a6002")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=979314029]
+layout_mode = 0
+offset_left = 825.0
+offset_top = 125.0
+offset_right = 1186.0
+offset_bottom = 449.0
+texture = ExtResource("2_450g6")
 
 [node name="Label" type="TextureRect" parent="." unique_id=1208191389]
 layout_mode = 0
@@ -40,10 +50,11 @@ texture = ExtResource("3_bbtn3")
 [node name="CoinLabel" type="Label" parent="Label" unique_id=1954410668]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 198.57144
-offset_top = 8.571427
-offset_right = 267.57144
-offset_bottom = 173.57143
+offset_left = 194.28577
+offset_top = 22.85714
+offset_right = 265.28577
+offset_bottom = 144.85715
+theme_override_fonts/font = ExtResource("4_8131l")
 theme_override_font_sizes/font_size = 100
 text = "0"
 

@@ -1,0 +1,4 @@
+[gd_resource type="Theme" format=3 uid="uid://b3g1fwdok3h4j"]
+
+[resource]
+Button/sounds/pressed_sound = null

@@ -14,6 +14,7 @@
 [ext_resource type="Script" uid="uid://cjuufocsk52d0" path="res://scripts/UpgradeSpeed.gd" id="10_d0dq5"]
 [ext_resource type="Script" uid="uid://b5tafc2in3ed4" path="res://scripts/CarrotTimeBar.gd" id="11_i4b1j"]
 [ext_resource type="Texture2D" uid="uid://c6og6bkld0n2h" path="res://sprites/texturebar/Over.png" id="12_j5tww"]
+[ext_resource type="FontFile" uid="uid://rlm27chjf8fn" path="res://theme/inter-extra-bold (1).otf" id="15_7moph"]
 
 [node name="CarrotScene" type="Control" unique_id=1252302154]
 layout_mode = 3
@@ -143,6 +144,28 @@ offset_bottom = 245.0
 icon = ExtResource("8_nifsu")
 flat = true
 script = ExtResource("10_d0dq5")
+
+[node name="CarLabelValue" type="Label" parent="CarrotsUpgrade" unique_id=1345853814]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 205.0
+offset_top = 72.0
+offset_right = 245.0
+offset_bottom = 97.0
+theme_override_fonts/font = ExtResource("15_7moph")
+theme_override_font_sizes/font_size = 20
+text = "0"
+
+[node name="CarLabelSpeed" type="Label" parent="CarrotsUpgrade" unique_id=1514708005]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 472.0
+offset_top = 72.0
+offset_right = 512.0
+offset_bottom = 97.0
+theme_override_fonts/font = ExtResource("15_7moph")
+theme_override_font_sizes/font_size = 20
+text = "0"
 
 [connection signal="pressed" from="CarrotsTillage" to="CarrotsTillage" method="_on_pressed"]
 [connection signal="pressed" from="CarrotsUpgrade/UpgradeValue" to="CarrotsUpgrade/UpgradeValue" method="_on_pressed"]
